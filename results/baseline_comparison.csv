@@ -1,0 +1,4 @@
+method,sdes_D,rmse_mps,source
+LDP_v3_reproduced,1.73842822,1.0764,historical reproduced baseline
+joint_probabilistic_arrival,1.1498447469223414,0.644789975212374,historical retained candidate
+MD-LDP_reported,1.155,,published presentation; not independently rerun

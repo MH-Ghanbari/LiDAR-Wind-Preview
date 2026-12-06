@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+.venv/
+venv/
+*.mat
+*.npz
+*.npy
+output/
+.vscode/
+.idea/
